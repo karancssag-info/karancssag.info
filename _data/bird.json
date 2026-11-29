@@ -77,25 +77,25 @@
                     "imageLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
                     "__typename": "Species"
                 },
-                "count": 2,
+                "count": 3,
                 "breakdown": {
                     "unlikely": 0,
                     "uncertain": 0,
                     "veryLikely": 0,
-                    "almostCertain": 2,
+                    "almostCertain": 3,
                     "__typename": "SpeciesCountBreakdown"
                 },
                 "averageProbability": null,
                 "__typename": "SpeciesCount",
                 "lastDetection": {
-                    "id": "12534890842",
-                    "timestamp": "2026-11-29T13:56:38+01:00",
-                    "score": 8.61344775175645,
+                    "id": "12535899703",
+                    "timestamp": "2026-11-29T14:52:41+01:00",
+                    "score": 9.257352723823105,
                     "probability": 0.6620492935180664,
-                    "confidence": 0.7,
+                    "confidence": 0.94,
                     "certainty": "almost_certain",
-                    "voteUrl": "https://app.birdweather.com/detections/1795956998-12534890842-25704/vote",
-                    "flagUrl": "https://app.birdweather.com/detections/1795956998-12534890842-25704/flag",
+                    "voteUrl": "https://app.birdweather.com/detections/1795960361-12535899703-25704/vote",
+                    "flagUrl": "https://app.birdweather.com/detections/1795960361-12535899703-25704/flag",
                     "station": {
                         "id": "25704",
                         "name": "BirdNET-Pi - karancssag",
@@ -105,8 +105,8 @@
                         "__typename": "Station"
                     },
                     "soundscape": {
-                        "timestamp": "2026-11-29T13:56:38+01:00",
-                        "url": "https://media.birdweather.com/soundscapes/25704/25704-20261129-125638.flac",
+                        "timestamp": "2026-11-29T14:52:41+01:00",
+                        "url": "https://media.birdweather.com/soundscapes/25704/25704-20261129-135241.flac",
                         "duration": 3,
                         "startTime": 0,
                         "endTime": 3,
