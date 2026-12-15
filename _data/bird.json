@@ -2,63 +2,6 @@
     "data": {
         "species": [
             {
-                "speciesId": "18",
-                "species": {
-                    "id": "18",
-                    "scientificName": "Garrulus glandarius",
-                    "commonName": "Szajk\u00f3",
-                    "thumbnailUrl": "https://media.birdweather.com/species/18/EurasianJay-thumbnail-c77a71fdd86361404b9cf9b9338e8df6.jpg",
-                    "imageUrl": "https://media.birdweather.com/species/18/EurasianJay-standard-3cd5403b683fc176f7690defb189aa79.jpg",
-                    "birdweatherUrl": "https://app.birdweather.com/species/eurasian-jay",
-                    "ebirdUrl": "https://ebird.org/species/eurjay1",
-                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Eurasian_jay",
-                    "wikipediaSummary": "The Eurasian jay (Garrulus glandarius) is a species of passerine bird in the family Corvidae. It occurs over a vast region from western Europe and north-west Africa to the Indian subcontinent and further to the eastern seaboard of Asia and down into south-east Asia. Across this vast range, several distinct racial forms have evolved which look very different from each other, especially when comparing forms at the extremes of its range.\nThe bird is called jay, without any epithets, by English speakers in Great Britain and Ireland.",
-                    "color": "#a0d744",
-                    "thumbhash": "l/gFDwJLV5h2pYhQqWiqdoiHiA5sCIQA",
-                    "imageCredit": "<a href=\"//commons.wikimedia.org/wiki/User:Lviatour\" title=\"User:Lviatour\">Luc Viatour</a>",
-                    "imageLicense": "CC-BY-SA-3.0",
-                    "imageLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-                    "__typename": "Species"
-                },
-                "count": 1,
-                "breakdown": {
-                    "unlikely": 0,
-                    "uncertain": 0,
-                    "veryLikely": 0,
-                    "almostCertain": 1,
-                    "__typename": "SpeciesCountBreakdown"
-                },
-                "averageProbability": null,
-                "__typename": "SpeciesCount",
-                "lastDetection": {
-                    "id": "12773639335",
-                    "timestamp": "2026-12-14T14:55:05+01:00",
-                    "score": 9.142821094269154,
-                    "probability": 0.6493605375289917,
-                    "confidence": 0.9,
-                    "certainty": "almost_certain",
-                    "voteUrl": "https://app.birdweather.com/detections/1797256505-12773639335-25704/vote",
-                    "flagUrl": "https://app.birdweather.com/detections/1797256505-12773639335-25704/flag",
-                    "station": {
-                        "id": "25704",
-                        "name": "BirdNET-Pi - karancssag",
-                        "type": "birdnetpi",
-                        "audioUrl": null,
-                        "videoUrl": null,
-                        "__typename": "Station"
-                    },
-                    "soundscape": {
-                        "timestamp": "2026-12-14T14:55:05+01:00",
-                        "url": "https://media.birdweather.com/soundscapes/25704/25704-20261214-135505.flac",
-                        "duration": 3,
-                        "startTime": 0,
-                        "endTime": 3,
-                        "__typename": "Soundscape"
-                    },
-                    "__typename": "Detection"
-                }
-            },
-            {
                 "speciesId": "52",
                 "species": {
                     "id": "52",
@@ -107,6 +50,63 @@
                     "soundscape": {
                         "timestamp": "2026-12-15T10:25:20+01:00",
                         "url": "https://media.birdweather.com/soundscapes/25704/25704-20261215-092520.flac",
+                        "duration": 3,
+                        "startTime": 0,
+                        "endTime": 3,
+                        "__typename": "Soundscape"
+                    },
+                    "__typename": "Detection"
+                }
+            },
+            {
+                "speciesId": "780",
+                "species": {
+                    "id": "780",
+                    "scientificName": "Turdus torquatus",
+                    "commonName": "\u00d6rv\u00f6s rig\u00f3",
+                    "thumbnailUrl": "https://media.birdweather.com/species/780/RingOuzel-thumbnail-4f909303511615692e4c7fc68c4cca20.jpg",
+                    "imageUrl": "https://media.birdweather.com/species/780/RingOuzel-standard-6291a8ad0cc46a368cd8402c06e4e217.jpg",
+                    "birdweatherUrl": "https://app.birdweather.com/species/ring-ouzel",
+                    "ebirdUrl": "https://ebird.org/species/rinouz1",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ring_ouzel",
+                    "wikipediaSummary": "The ring ouzel (Turdus torquatus) is a mainly European member of the thrush family Turdidae. It is a medium-sized thrush, 23\u201324 centimetres (9.1\u20139.4 in) in length and weighing 90\u2013138 grams (3.2\u20134.9 oz). The male is predominantly black with a conspicuous white crescent across its breast. Females are browner and duller than males, and young birds may lack the pale chest markings altogether. In all but the northernmost part of its range, this is a high-altitude species, with three races breeding in mountains from Ireland east to Iran. It breeds in open mountain areas with some trees or shrubs, the latter often including heather, conifers, beech, hairy alpenrose or juniper. It is a migratory bird, leaving the breeding areas to winter in southern Europe, North Africa and Turkey, typically in mountains with juniper bushes. The typical clutch is 3\u20136 brown-flecked pale blue or greenish-blue eggs. They are incubated almost entirely by the female, with hatching normally occurring after 13 days. The altricial, downy chicks fledge in another 14 days and are dependent on their parents for about 12 days after fledging.\nThe ring ouzel is omnivorous, eating invertebrates, particularly insects and earthworms, some small vertebrates, and a wide range of fruit. Most animal prey is caught on the ground. During spring migration and the breeding season, invertebrates dominate the adult's diet and are also fed to the chicks. Later in the year, fruit becomes more important, particularly the common juniper.\nWith an extensive range and a large population, the ring ouzel is evaluated as least concern by the International Union for Conservation of Nature (IUCN). There are signs of decline in several countries; suspected causes including climate change, human disturbance, hunting and outdoor leisure activities. Loss of junipers may also be a factor in some areas. Natural hazards include predation by mammalian carnivores and birds of prey, and locally there may also be competition from other large thrushes such as the common blackbird, mistle thrush and fieldfare.",
+                    "color": "#37e188",
+                    "thumbhash": "WwgKDwKXSXZQhYiHdTm4eHh5Nl8wg0AE",
+                    "imageCredit": "Paco G\u00f3mez",
+                    "imageLicense": "CC BY-SA 2.0",
+                    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+                    "__typename": "Species"
+                },
+                "count": 1,
+                "breakdown": {
+                    "unlikely": 0,
+                    "uncertain": 0,
+                    "veryLikely": 0,
+                    "almostCertain": 1,
+                    "__typename": "SpeciesCountBreakdown"
+                },
+                "averageProbability": null,
+                "__typename": "SpeciesCount",
+                "lastDetection": {
+                    "id": "12788250617",
+                    "timestamp": "2026-12-15T14:03:06+01:00",
+                    "score": 4.892784994046286,
+                    "probability": 0.018681850284337997,
+                    "confidence": 0.92,
+                    "certainty": "almost_certain",
+                    "voteUrl": "https://app.birdweather.com/detections/1797339786-12788250617-25704/vote",
+                    "flagUrl": "https://app.birdweather.com/detections/1797339786-12788250617-25704/flag",
+                    "station": {
+                        "id": "25704",
+                        "name": "BirdNET-Pi - karancssag",
+                        "type": "birdnetpi",
+                        "audioUrl": null,
+                        "videoUrl": null,
+                        "__typename": "Station"
+                    },
+                    "soundscape": {
+                        "timestamp": "2026-12-15T14:03:06+01:00",
+                        "url": "https://media.birdweather.com/soundscapes/25704/25704-20261215-130306.flac",
                         "duration": 3,
                         "startTime": 0,
                         "endTime": 3,
