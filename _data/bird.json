@@ -134,12 +134,12 @@
                     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
                     "__typename": "Species"
                 },
-                "count": 3,
+                "count": 1,
                 "breakdown": {
                     "unlikely": 0,
                     "uncertain": 0,
                     "veryLikely": 0,
-                    "almostCertain": 3,
+                    "almostCertain": 1,
                     "__typename": "SpeciesCountBreakdown"
                 },
                 "averageProbability": null,
@@ -278,6 +278,63 @@
                     "soundscape": {
                         "timestamp": "2026-12-22T09:53:48+01:00",
                         "url": "https://media.birdweather.com/soundscapes/25704/25704-20261222-085348.flac",
+                        "duration": 3,
+                        "startTime": 0,
+                        "endTime": 3,
+                        "__typename": "Soundscape"
+                    },
+                    "__typename": "Detection"
+                }
+            },
+            {
+                "speciesId": "35",
+                "species": {
+                    "id": "35",
+                    "scientificName": "Turdus merula",
+                    "commonName": "Fekete rig\u00f3",
+                    "thumbnailUrl": "https://media.birdweather.com/species/35/EurasianBlackbird-thumbnail-276878929bed08167d1fd9bf34d63d40.jpg",
+                    "imageUrl": "https://media.birdweather.com/species/35/EurasianBlackbird-standard-618b3a5132c7c359fb2a2884c39deb39.jpg",
+                    "birdweatherUrl": "https://app.birdweather.com/species/eurasian-blackbird",
+                    "ebirdUrl": "https://ebird.org/species/eurbla",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Common_blackbird",
+                    "wikipediaSummary": "The common blackbird (Turdus merula) is a species of true thrush. It is also called the Eurasian blackbird (especially in North America, to distinguish it from the unrelated New World blackbirds), or simply the blackbird where this does not lead to confusion with a similar-looking local species. It breeds in Europe, Asiatic Russia, and North Africa, and has been introduced to Australia and New Zealand. It has a number of subspecies across its large range; a few of the Asian subspecies are sometimes considered to be full species. Depending on latitude, the common blackbird may be resident, partially migratory, or fully migratory.\nThe adult male of the common blackbird (Turdus merula merula, the nominate subspecies), which is found throughout most of Europe, is all black except for a yellow eye-ring and bill and has a rich, melodious song; the adult female and juvenile have mainly dark brown plumage. This species breeds in woods and gardens, building a neat, cup-shaped nest, bound together with mud. It is omnivorous, eating a wide range of insects, earthworms, berries, and fruits.\nBoth sexes are territorial on the breeding grounds, with distinctive threat displays, but are more gregarious during migration and in wintering areas. Pairs stay in their territory throughout the year where the climate is sufficiently temperate. This common and conspicuous species has given rise to a number of literary and cultural references, frequently related to its song.",
+                    "color": "#ff65df",
+                    "thumbhash": "GfkFFwKRmrx2ZYiaaQe69nlzScn3T7IA",
+                    "imageCredit": "<a rel=\"nofollow\" class=\"external text\" href=\"http://photo-natur.de\">Andreas Trepte</a>",
+                    "imageLicense": "CC BY-SA 2.5",
+                    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+                    "__typename": "Species"
+                },
+                "count": 1,
+                "breakdown": {
+                    "unlikely": 0,
+                    "uncertain": 0,
+                    "veryLikely": 0,
+                    "almostCertain": 1,
+                    "__typename": "SpeciesCountBreakdown"
+                },
+                "averageProbability": null,
+                "__typename": "SpeciesCount",
+                "lastDetection": {
+                    "id": "12913195133",
+                    "timestamp": "2026-12-23T07:38:21+01:00",
+                    "score": 9.429696016577202,
+                    "probability": 0.8457356691360474,
+                    "confidence": 0.87,
+                    "certainty": "almost_certain",
+                    "voteUrl": "https://app.birdweather.com/detections/1798007901-12913195133-25704/vote",
+                    "flagUrl": "https://app.birdweather.com/detections/1798007901-12913195133-25704/flag",
+                    "station": {
+                        "id": "25704",
+                        "name": "BirdNET-Pi - karancssag",
+                        "type": "birdnetpi",
+                        "audioUrl": null,
+                        "videoUrl": null,
+                        "__typename": "Station"
+                    },
+                    "soundscape": {
+                        "timestamp": "2026-12-23T07:38:21+01:00",
+                        "url": "https://media.birdweather.com/soundscapes/25704/25704-20261223-063821.flac",
                         "duration": 3,
                         "startTime": 0,
                         "endTime": 3,
@@ -449,6 +506,63 @@
                     "soundscape": {
                         "timestamp": "2026-12-22T19:30:46+01:00",
                         "url": "https://media.birdweather.com/soundscapes/25704/25704-20261222-183046.flac",
+                        "duration": 3,
+                        "startTime": 0,
+                        "endTime": 3,
+                        "__typename": "Soundscape"
+                    },
+                    "__typename": "Detection"
+                }
+            },
+            {
+                "speciesId": "780",
+                "species": {
+                    "id": "780",
+                    "scientificName": "Turdus torquatus",
+                    "commonName": "\u00d6rv\u00f6s rig\u00f3",
+                    "thumbnailUrl": "https://media.birdweather.com/species/780/RingOuzel-thumbnail-4f909303511615692e4c7fc68c4cca20.jpg",
+                    "imageUrl": "https://media.birdweather.com/species/780/RingOuzel-standard-6291a8ad0cc46a368cd8402c06e4e217.jpg",
+                    "birdweatherUrl": "https://app.birdweather.com/species/ring-ouzel",
+                    "ebirdUrl": "https://ebird.org/species/rinouz1",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ring_ouzel",
+                    "wikipediaSummary": "The ring ouzel (Turdus torquatus) is a mainly European member of the thrush family Turdidae. It is a medium-sized thrush, 23\u201324 centimetres (9.1\u20139.4 in) in length and weighing 90\u2013138 grams (3.2\u20134.9 oz). The male is predominantly black with a conspicuous white crescent across its breast. Females are browner and duller than males, and young birds may lack the pale chest markings altogether. In all but the northernmost part of its range, this is a high-altitude species, with three races breeding in mountains from Ireland east to Iran. It breeds in open mountain areas with some trees or shrubs, the latter often including heather, conifers, beech, hairy alpenrose or juniper. It is a migratory bird, leaving the breeding areas to winter in southern Europe, North Africa and Turkey, typically in mountains with juniper bushes. The typical clutch is 3\u20136 brown-flecked pale blue or greenish-blue eggs. They are incubated almost entirely by the female, with hatching normally occurring after 13 days. The altricial, downy chicks fledge in another 14 days and are dependent on their parents for about 12 days after fledging.\nThe ring ouzel is omnivorous, eating invertebrates, particularly insects and earthworms, some small vertebrates, and a wide range of fruit. Most animal prey is caught on the ground. During spring migration and the breeding season, invertebrates dominate the adult's diet and are also fed to the chicks. Later in the year, fruit becomes more important, particularly the common juniper.\nWith an extensive range and a large population, the ring ouzel is evaluated as least concern by the International Union for Conservation of Nature (IUCN). There are signs of decline in several countries; suspected causes including climate change, human disturbance, hunting and outdoor leisure activities. Loss of junipers may also be a factor in some areas. Natural hazards include predation by mammalian carnivores and birds of prey, and locally there may also be competition from other large thrushes such as the common blackbird, mistle thrush and fieldfare.",
+                    "color": "#37e188",
+                    "thumbhash": "WwgKDwKXSXZQhYiHdTm4eHh5Nl8wg0AE",
+                    "imageCredit": "Paco G\u00f3mez",
+                    "imageLicense": "CC BY-SA 2.0",
+                    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+                    "__typename": "Species"
+                },
+                "count": 1,
+                "breakdown": {
+                    "unlikely": 0,
+                    "uncertain": 0,
+                    "veryLikely": 0,
+                    "almostCertain": 1,
+                    "__typename": "SpeciesCountBreakdown"
+                },
+                "averageProbability": null,
+                "__typename": "SpeciesCount",
+                "lastDetection": {
+                    "id": "12913195134",
+                    "timestamp": "2026-12-23T07:38:22+01:00",
+                    "score": 4.516356798541411,
+                    "probability": 0.015981638804078102,
+                    "confidence": 0.82,
+                    "certainty": "almost_certain",
+                    "voteUrl": "https://app.birdweather.com/detections/1798007902-12913195134-25704/vote",
+                    "flagUrl": "https://app.birdweather.com/detections/1798007902-12913195134-25704/flag",
+                    "station": {
+                        "id": "25704",
+                        "name": "BirdNET-Pi - karancssag",
+                        "type": "birdnetpi",
+                        "audioUrl": null,
+                        "videoUrl": null,
+                        "__typename": "Station"
+                    },
+                    "soundscape": {
+                        "timestamp": "2026-12-23T07:38:22+01:00",
+                        "url": "https://media.birdweather.com/soundscapes/25704/25704-20261223-063822.flac",
                         "duration": 3,
                         "startTime": 0,
                         "endTime": 3,
