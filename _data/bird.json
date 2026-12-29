@@ -145,14 +145,14 @@
                 "averageProbability": null,
                 "__typename": "SpeciesCount",
                 "lastDetection": {
-                    "id": "13009174651",
-                    "timestamp": "2026-12-29T09:13:18+01:00",
-                    "score": 7.990521469307783,
+                    "id": "13010893361",
+                    "timestamp": "2026-12-29T12:38:01+01:00",
+                    "score": 7.961057968155062,
                     "probability": 0.3529891073703766,
-                    "confidence": 0.77,
+                    "confidence": 0.76,
                     "certainty": "almost_certain",
-                    "voteUrl": "https://app.birdweather.com/detections/1798531998-13009174651-25704/vote",
-                    "flagUrl": "https://app.birdweather.com/detections/1798531998-13009174651-25704/flag",
+                    "voteUrl": "https://app.birdweather.com/detections/1798544281-13010893361-25704/vote",
+                    "flagUrl": "https://app.birdweather.com/detections/1798544281-13010893361-25704/flag",
                     "station": {
                         "id": "25704",
                         "name": "BirdNET-Pi - karancssag",
@@ -162,8 +162,8 @@
                         "__typename": "Station"
                     },
                     "soundscape": {
-                        "timestamp": "2026-12-29T09:13:18+01:00",
-                        "url": "https://media.birdweather.com/soundscapes/25704/25704-20261229-081318.flac",
+                        "timestamp": "2026-12-29T12:38:01+01:00",
+                        "url": "https://media.birdweather.com/soundscapes/25704/25704-20261229-113801.flac",
                         "duration": 3,
                         "startTime": 0,
                         "endTime": 3,
