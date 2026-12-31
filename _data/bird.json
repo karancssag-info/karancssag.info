@@ -20,12 +20,12 @@
                     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
                     "__typename": "Species"
                 },
-                "count": 6,
+                "count": 5,
                 "breakdown": {
                     "unlikely": 0,
                     "uncertain": 0,
                     "veryLikely": 0,
-                    "almostCertain": 6,
+                    "almostCertain": 5,
                     "__typename": "SpeciesCountBreakdown"
                 },
                 "averageProbability": null,
@@ -77,25 +77,25 @@
                     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
                     "__typename": "Species"
                 },
-                "count": 2,
+                "count": 3,
                 "breakdown": {
                     "unlikely": 0,
                     "uncertain": 0,
                     "veryLikely": 0,
-                    "almostCertain": 2,
+                    "almostCertain": 3,
                     "__typename": "SpeciesCountBreakdown"
                 },
                 "averageProbability": null,
                 "__typename": "SpeciesCount",
                 "lastDetection": {
-                    "id": "13042944802",
-                    "timestamp": "2026-12-31T09:28:41+01:00",
-                    "score": 8.204745819683392,
+                    "id": "13045407357",
+                    "timestamp": "2026-12-31T13:49:57+01:00",
+                    "score": 8.444775421647766,
                     "probability": 0.41442739963531494,
-                    "confidence": 0.77,
+                    "confidence": 0.86,
                     "certainty": "almost_certain",
-                    "voteUrl": "https://app.birdweather.com/detections/1798705721-13042944802-25704/vote",
-                    "flagUrl": "https://app.birdweather.com/detections/1798705721-13042944802-25704/flag",
+                    "voteUrl": "https://app.birdweather.com/detections/1798721397-13045407357-25704/vote",
+                    "flagUrl": "https://app.birdweather.com/detections/1798721397-13045407357-25704/flag",
                     "station": {
                         "id": "25704",
                         "name": "BirdNET-Pi - karancssag",
@@ -105,8 +105,8 @@
                         "__typename": "Station"
                     },
                     "soundscape": {
-                        "timestamp": "2026-12-31T09:28:41+01:00",
-                        "url": "https://media.birdweather.com/soundscapes/25704/25704-20261231-082841.flac",
+                        "timestamp": "2026-12-31T13:49:57+01:00",
+                        "url": "https://media.birdweather.com/soundscapes/25704/25704-20261231-124957.flac",
                         "duration": 3,
                         "startTime": 0,
                         "endTime": 3,
