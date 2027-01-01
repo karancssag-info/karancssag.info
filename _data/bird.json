@@ -20,25 +20,25 @@
                     "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
                     "__typename": "Species"
                 },
-                "count": 6,
+                "count": 7,
                 "breakdown": {
                     "unlikely": 0,
                     "uncertain": 0,
                     "veryLikely": 0,
-                    "almostCertain": 6,
+                    "almostCertain": 7,
                     "__typename": "SpeciesCountBreakdown"
                 },
                 "averageProbability": null,
                 "__typename": "SpeciesCount",
                 "lastDetection": {
-                    "id": "13060004924",
-                    "timestamp": "2027-01-01T09:32:32+01:00",
-                    "score": 9.543073731835056,
+                    "id": "13060505263",
+                    "timestamp": "2027-01-01T10:29:57+01:00",
+                    "score": 9.677936631589212,
                     "probability": 0.9035400748252869,
-                    "confidence": 0.88,
+                    "confidence": 0.94,
                     "certainty": "almost_certain",
-                    "voteUrl": "https://app.birdweather.com/detections/1798792352-13060004924-25704/vote",
-                    "flagUrl": "https://app.birdweather.com/detections/1798792352-13060004924-25704/flag",
+                    "voteUrl": "https://app.birdweather.com/detections/1798795797-13060505263-25704/vote",
+                    "flagUrl": "https://app.birdweather.com/detections/1798795797-13060505263-25704/flag",
                     "station": {
                         "id": "25704",
                         "name": "BirdNET-Pi - karancssag",
@@ -48,8 +48,8 @@
                         "__typename": "Station"
                     },
                     "soundscape": {
-                        "timestamp": "2027-01-01T09:32:32+01:00",
-                        "url": "https://media.birdweather.com/soundscapes/25704/25704-20270101-083232.flac",
+                        "timestamp": "2027-01-01T10:29:57+01:00",
+                        "url": "https://media.birdweather.com/soundscapes/25704/25704-20270101-092957.flac",
                         "duration": 3,
                         "startTime": 0,
                         "endTime": 3,
@@ -392,6 +392,63 @@
                     "soundscape": {
                         "timestamp": "2027-01-01T07:38:25+01:00",
                         "url": "https://media.birdweather.com/soundscapes/25704/25704-20270101-063825.flac",
+                        "duration": 3,
+                        "startTime": 0,
+                        "endTime": 3,
+                        "__typename": "Soundscape"
+                    },
+                    "__typename": "Detection"
+                }
+            },
+            {
+                "speciesId": "346",
+                "species": {
+                    "id": "346",
+                    "scientificName": "Acanthis flammea",
+                    "commonName": "Zsezse",
+                    "thumbnailUrl": "https://media.birdweather.com/species/346/CommonRedpoll-thumbnail-eea4183cba3c44c234a3206c9c29cb9e.jpg",
+                    "imageUrl": "https://media.birdweather.com/species/346/CommonRedpoll-standard-f527029293e680b0ae813500ca90a238.jpg",
+                    "birdweatherUrl": "https://app.birdweather.com/species/common-redpoll",
+                    "ebirdUrl": "https://ebird.org/species/comred",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Common_redpoll",
+                    "wikipediaSummary": "The common redpoll or mealy redpoll (Acanthis flammea) is a species of bird in the finch family. It breeds somewhat further south than the Arctic redpoll, also in habitats with thickets or shrubs.",
+                    "color": "#ff6aca",
+                    "thumbhash": "5QcKHwSwm5eYaIdmZniHiHd393WIP4gF",
+                    "imageCredit": "<a href=\"//commons.wikimedia.org/wiki/User:Cephas\" title=\"User:Cephas\">Cephas</a>",
+                    "imageLicense": "CC BY-SA 3.0",
+                    "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+                    "__typename": "Species"
+                },
+                "count": 1,
+                "breakdown": {
+                    "unlikely": 0,
+                    "uncertain": 0,
+                    "veryLikely": 0,
+                    "almostCertain": 1,
+                    "__typename": "SpeciesCountBreakdown"
+                },
+                "averageProbability": null,
+                "__typename": "SpeciesCount",
+                "lastDetection": {
+                    "id": "13060542375",
+                    "timestamp": "2027-01-01T10:34:15+01:00",
+                    "score": 5.756638509024476,
+                    "probability": 0.05550479143857956,
+                    "confidence": 0.81,
+                    "certainty": "almost_certain",
+                    "voteUrl": "https://app.birdweather.com/detections/1798796055-13060542375-25704/vote",
+                    "flagUrl": "https://app.birdweather.com/detections/1798796055-13060542375-25704/flag",
+                    "station": {
+                        "id": "25704",
+                        "name": "BirdNET-Pi - karancssag",
+                        "type": "birdnetpi",
+                        "audioUrl": null,
+                        "videoUrl": null,
+                        "__typename": "Station"
+                    },
+                    "soundscape": {
+                        "timestamp": "2027-01-01T10:34:15+01:00",
+                        "url": "https://media.birdweather.com/soundscapes/25704/25704-20270101-093415.flac",
                         "duration": 3,
                         "startTime": 0,
                         "endTime": 3,
