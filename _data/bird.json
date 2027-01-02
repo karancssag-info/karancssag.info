@@ -191,25 +191,25 @@
                     "imageLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
                     "__typename": "Species"
                 },
-                "count": 1,
+                "count": 2,
                 "breakdown": {
                     "unlikely": 0,
                     "uncertain": 0,
                     "veryLikely": 0,
-                    "almostCertain": 1,
+                    "almostCertain": 2,
                     "__typename": "SpeciesCountBreakdown"
                 },
                 "averageProbability": null,
                 "__typename": "SpeciesCount",
                 "lastDetection": {
-                    "id": "13078103650",
-                    "timestamp": "2027-01-02T10:03:49+01:00",
-                    "score": 7.906846739409639,
+                    "id": "13082560902",
+                    "timestamp": "2027-01-02T15:26:56+01:00",
+                    "score": 8.323616322341739,
                     "probability": 0.34665948152542114,
-                    "confidence": 0.75,
+                    "confidence": 0.91,
                     "certainty": "almost_certain",
-                    "voteUrl": "https://app.birdweather.com/detections/1798880629-13078103650-25704/vote",
-                    "flagUrl": "https://app.birdweather.com/detections/1798880629-13078103650-25704/flag",
+                    "voteUrl": "https://app.birdweather.com/detections/1798900016-13082560902-25704/vote",
+                    "flagUrl": "https://app.birdweather.com/detections/1798900016-13082560902-25704/flag",
                     "station": {
                         "id": "25704",
                         "name": "BirdNET-Pi - karancssag",
@@ -219,8 +219,8 @@
                         "__typename": "Station"
                     },
                     "soundscape": {
-                        "timestamp": "2027-01-02T10:03:49+01:00",
-                        "url": "https://media.birdweather.com/soundscapes/25704/25704-20270102-090349.flac",
+                        "timestamp": "2027-01-02T15:26:56+01:00",
+                        "url": "https://media.birdweather.com/soundscapes/25704/25704-20270102-142656.flac",
                         "duration": 3,
                         "startTime": 0,
                         "endTime": 3,
@@ -316,14 +316,14 @@
                 "averageProbability": null,
                 "__typename": "SpeciesCount",
                 "lastDetection": {
-                    "id": "13064451025",
-                    "timestamp": "2027-01-01T15:22:00+01:00",
-                    "score": 7.651928507007651,
+                    "id": "13082412156",
+                    "timestamp": "2027-01-02T15:20:12+01:00",
+                    "score": 7.716664959252898,
                     "probability": 0.20491398870944977,
-                    "confidence": 0.92,
+                    "confidence": 0.95,
                     "certainty": "almost_certain",
-                    "voteUrl": "https://app.birdweather.com/detections/1798813320-13064451025-25704/vote",
-                    "flagUrl": "https://app.birdweather.com/detections/1798813320-13064451025-25704/flag",
+                    "voteUrl": "https://app.birdweather.com/detections/1798899612-13082412156-25704/vote",
+                    "flagUrl": "https://app.birdweather.com/detections/1798899612-13082412156-25704/flag",
                     "station": {
                         "id": "25704",
                         "name": "BirdNET-Pi - karancssag",
@@ -333,8 +333,8 @@
                         "__typename": "Station"
                     },
                     "soundscape": {
-                        "timestamp": "2027-01-01T15:22:00+01:00",
-                        "url": "https://media.birdweather.com/soundscapes/25704/25704-20270101-142200.flac",
+                        "timestamp": "2027-01-02T15:20:12+01:00",
+                        "url": "https://media.birdweather.com/soundscapes/25704/25704-20270102-142012.flac",
                         "duration": 3,
                         "startTime": 0,
                         "endTime": 3,
